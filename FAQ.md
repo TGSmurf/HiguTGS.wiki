@@ -1,5 +1,3 @@
-FAQ
-
 **I’m new to Higurashi, how do I play it?** 
 
 It’s a visual novel made of 8 parts. You can get the first arc for free on steam. The rest needs to be bought.
