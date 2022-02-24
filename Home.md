@@ -1,17 +1,13 @@
-![](https://cdn.discordapp.com/attachments/435386185758670850/946343573534674944/IMG_5788.jpg)
-
-### Introduction
+# Introduction
 
  Hi, I’m TheGoldenSmurf. This project is my personal interpretation of Higurashi’s sprites & CGs, aiming to be more faithful to the original ones than the other official versions. 
 
+![](https://cdn.discordapp.com/attachments/435386185758670850/946343573534674944/IMG_5788.jpg)
 
 
-
+* Showcase
 
 ![](https://cdn.discordapp.com/attachments/435386185758670850/946343424964034590/IMG_5786.jpg) 
-
-It is compatible with both the Steam and any DRM-free versions (including GOG) of the game.
-
 
 
 It’s available entirely for free. 
@@ -25,7 +21,7 @@ Or join my patreon.
 
 Currently, the mod is available for the first arc, Onikakushi. 
 
-- How to install
+* Installation
 
 For starters, you need Higurashi ch1 installed. It’s free on Steam. 
 
