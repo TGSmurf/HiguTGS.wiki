@@ -1,6 +1,16 @@
-![](https://cdn.discordapp.com/attachments/435386185758670850/945607410582708254/IMG_5632.jpg)
+![](https://cdn.discordapp.com/attachments/435386185758670850/946343573534674944/IMG_5788.jpg)
 
-This project aims is my personal interpretation of Higurashi’s sprites & CGs, aiming to be more faithful to the original ones. 
+### Hi, I’m TheGoldenSmurf. This project is my personal interpretation of Higurashi’s sprites & CGs, aiming to be more faithful to the original ones than the other official versions. 
+
+
+
+
+
+![](https://cdn.discordapp.com/attachments/435386185758670850/946343424964034590/IMG_5786.jpg) 
+
+It is compatible with both the Steam and any DRM-free versions (including GOG) of the game.
+
+
 
 It’s available entirely for free. 
 
@@ -32,15 +42,3 @@ Depending on whether you want to read it with console background & 16:9 format, 
 Then go to CG and replace the folder "scene"
 
 Done!
-
-
-FAQ
-
-I’m new to Higurashi, how do I play it?
-It’s a visual novel made of 8 parts. You can get the first arc for free on steam. The rest needs to be bought. 
-
-Can the mod be used for the other parts?
-No, it’s specifically built for the 1st one and doesn’t have the necessary content for the future ones, for now at least. 
-
-I have technical issues. 
-This mod only changes some graphics and as such shouldn’t create issues, so if you have some, check 07th’s mod FAQ and discord server instead. 
