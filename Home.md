@@ -10,18 +10,9 @@
 ![](https://cdn.discordapp.com/attachments/435386185758670850/946343424964034590/IMG_5786.jpg) 
 
 
-It’s available entirely for free. 
-
-Instead, if you want to support the project (which would also help to continue it), donations would be very appreciated. 
-
-You can do it directly through Paypal
-
-Or join my patreon. 
-
-
 Currently, the mod is available for the first arc, Onikakushi. 
 
-* Installation
+# Installation
 
 For starters, you need Higurashi ch1 installed. It’s free on Steam. 
 
