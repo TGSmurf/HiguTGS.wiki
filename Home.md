@@ -1,6 +1,8 @@
 ![](https://cdn.discordapp.com/attachments/435386185758670850/946343573534674944/IMG_5788.jpg)
 
-### Hi, I’m TheGoldenSmurf. This project is my personal interpretation of Higurashi’s sprites & CGs, aiming to be more faithful to the original ones than the other official versions. 
+### Introduction
+
+ Hi, I’m TheGoldenSmurf. This project is my personal interpretation of Higurashi’s sprites & CGs, aiming to be more faithful to the original ones than the other official versions. 
 
 
 
