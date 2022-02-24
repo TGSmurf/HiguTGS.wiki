@@ -10,4 +10,4 @@ No, it’s specifically built for the 1st one and doesn’t have the necessary c
 
 **I have technical issues.** 
 
-This mod only changes some graphics and as such shouldn’t create issues, so if you have some, check 07th’s mod FAQ and discord server instead.
+This mod only changes some graphics and as such shouldn’t create issues, so if you have some, check [07th mod’s FAQ or discord server](https://07th-mod.com/home/)
