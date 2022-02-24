@@ -29,6 +29,7 @@ so if  you want to keep the original files, do think about making a backup.
 Replace the "CGalt" folder by the one of the mod. 
 
 Depending on whether you want to read it with console background & 16:9 format, or the original & original format, you have to choose one of the two folders of CGs. 
-Then go to CG and replace the folder "scene"
+![](https://media.discordapp.net/attachments/945345540831473734/946373107642413106/IMG_5791.jpg)
+Then go to the folder "CG" and replace the folder "scene". 
 
 Done!
