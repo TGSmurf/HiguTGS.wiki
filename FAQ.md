@@ -2,11 +2,14 @@
 
 It’s a visual novel made of 8 parts. You can get the first arc for free on steam. The rest needs to be bought.
 
+**What version do I need?
 
+It is compatible with both the [Steam](https://store.steampowered.com/bundle/709/) and any [DRM-free](https://www.mangagamer.com/product_list.php?opt=search&keyword=Higurashi) versions (including GOG) of the game.
+It’s NOT compatible with the old/original Japanese release of the game.
 
 **Can the mod be used for the other parts?**
 
-No, it’s specifically built for the 1st one and doesn’t have the necessary content for the future ones, for now at least.
+No, it only has the content for the 1st one and doesn’t have the necessary art for the future ones, for now at least.
 
 **I have technical issues.** 
 
