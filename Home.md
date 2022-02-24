@@ -20,7 +20,8 @@ This mod requires 07th Mod to work, so next, you have to install it, fully modde
 https://07th-mod.com/home/
 
 Once that’s done, locate your game files (which should have been found to install 07th mod). 
-Higurashi When They Cry\HigurashiEp01_Data\StreamingAssets
+
+_Higurashi When They Cry\HigurashiEp01_Data\StreamingAssets_
 
 The mod will replace the Steam sprites and the CGs,
 so if  you want to keep the original files, do think about making a backup.
