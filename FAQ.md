@@ -11,6 +11,15 @@ It’s NOT compatible with the old/original Japanese release of the game.
 
 No, it only has the content for the 1st one and doesn’t have the necessary art for the future ones, for now at least.
 
+**Do I need to pay for it?**
+
+It’s available entirely for free. 
+Instead, if you want to support the project (which would also help to continue it), donations would be very appreciated. 
+
+You can do it directly through Paypal. 
+Or join my patreon. 
+
+
 **I have technical issues.** 
 
 This mod only changes some graphics and as such shouldn’t create issues, so if you have some, check [07th mod’s FAQ or discord server](https://07th-mod.com/home/)
