@@ -14,13 +14,13 @@
 
 # Installation
 
-For starters, you need Higurashi ch1 installed. It’s free on Steam. 
+For starters, you need Higurashi ch1 installed. It’s free on [Steam](https://store.steampowered.com/bundle/709/), or the [DRM-free](https://www.mangagamer.com/product_list.php?opt=search&keyword=Higurashi) version.
 
 This mod requires 07th Mod to work, so next, you have to install it, fully modded (language doesn't matter).
 https://07th-mod.com/home/
 
 Once that’s done, locate your game files (which should have been found to install 07th mod). 
-Steam\steamapps\common\Higurashi When They Cry\HigurashiEp01_Data\StreamingAssets
+Higurashi When They Cry\HigurashiEp01_Data\StreamingAssets
 
 The mod will replace the Steam sprites and the CGs,
 so if  you want to keep the original files, do think about making a backup.
