@@ -16,6 +16,9 @@ Compatible with both console backgrounds + 16:9 format and original backgrounds 
 
 **Currently, the mod is available for the first arc, Onikakushi.**
 
+[For specific questions or discussions, you can join the discord server](https://discord.gg/Mcy2XVhH)
+
+
 # Installation
 
 For starters, you need Higurashi ch1 installed. It’s free on [Steam](https://store.steampowered.com/bundle/709/), or the [DRM-free](https://www.mangagamer.com/product_list.php?opt=search&keyword=Higurashi) version.
