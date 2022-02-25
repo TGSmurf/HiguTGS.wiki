@@ -24,17 +24,21 @@ This mod requires 07th Mod to work, so next, you have to install it, fully modde
 
 https://07th-mod.com/home/
 
-Once that’s done, locate your game files (which should have been found to install 07th mod). 
+Once that’s done, [You can download the mod. ](https://mega.nz/folder/RQpUUDpB#kZLHbfXKA92b9l0JPECrew)
 
-_Higurashi When They Cry\HigurashiEp01_Data\StreamingAssets_
 
-The mod will replace the Steam sprites and the CGs,
-so if  you want to keep the original files, do think about making a backup.
+Then, locate your game files (which should have been found to install 07th mod). 
+
+_Higurashi When They Cry\HigurashiEp01_Data\StreamingAssets
+
+The mod will replace the Steam sprites and add CGs made for it, meaning both the console art and original art will still be fully playable. 
+So if you want to keep the original files of the Steam sprites, do think about making a backup.
 
 Replace the "CGalt" folder by the one of the mod. 
 
-Depending on whether you want to read it with console background & 16:9 format, or the original & original format, you have to choose one of the two folders of CGs. 
-![](https://media.discordapp.net/attachments/945345540831473734/946373107642413106/IMG_5791.jpg)
-Then go to the folder "CG" and replace the folder "scene". 
+If you wants to play with the updated, console 16:9 backgrounds, you’re done!
+
+
+If you prefer using the original background, then rename the folder "scene" of the downloaded CGalt into something like "scene_for_Consolebg", and rename "scene_for_OGbg" into "scene" so the game will recognize it instead. 
 
 Done!
