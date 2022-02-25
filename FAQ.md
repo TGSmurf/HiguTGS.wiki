@@ -27,4 +27,4 @@ This mod only changes some graphics and as such shouldn’t create issues, so if
 
 ## I have technical issues or a question that is definitely linked to the art mod
 
-For any question, you can [https://discord.gg/Mcy2XVhH](Join the discord server. )
+For any question, you can [Join the discord server.](https://discord.gg/Mcy2XVhH)
