@@ -41,6 +41,10 @@ Replace the "CGalt" folder by the one of the mod.
 
 **If you wants to play with the updated, console 16:9 backgrounds, you’re done!**
 
+Final step, click F10 after launching the game to go to the settings menu of the mod then modify the settings like this
+
+![](https://cdn.discordapp.com/attachments/435386185758670850/946717313300852736/setting1.JPG)
+
 
 # Extra Installation for the original backgrounds version
 
@@ -49,3 +53,7 @@ Replace the "CGalt" folder by the one of the mod.
 If you prefer using the original backgrounds, then rename the folder "scene" of the downloaded CGalt into something like "scene_for_Consolebg", and rename "scene_for_OGbg" into "scene" so the game will recognize it instead. 
 
 **Done!**
+
+Then modify the settings like above but like this. 
+
+![](https://cdn.discordapp.com/attachments/435386185758670850/946717313074348052/setting2.JPG)
