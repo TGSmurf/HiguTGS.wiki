@@ -18,7 +18,7 @@ It’s available entirely for free.
 Instead, if you want to support the project (which would also help to continue it), donations would be very appreciated. 
 
 You can do it directly through Paypal. 
-Or join my [patreon](https://www.patreon.com/thegoldensmurf]
+Or join my [patreon](https://www.patreon.com/thegoldensmurf)
 
 
 ## I have technical issues.
