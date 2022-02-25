@@ -11,6 +11,8 @@
 
 ![](https://cdn.discordapp.com/attachments/435386185758670850/946706234197803028/IMG_5856.jpg)
 
+Compatible with both console backgrounds + 16:9 format and original backgrounds + original format!
+
 
 **Currently, the mod is available for the first arc, Onikakushi.**
 
