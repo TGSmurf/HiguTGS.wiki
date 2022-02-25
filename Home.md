@@ -39,6 +39,8 @@ Replace the "CGalt" folder by the one of the mod.
 **If you wants to play with the updated, console 16:9 backgrounds, you’re done!**
 
 
-If you prefer using the original background, then rename the folder "scene" of the downloaded CGalt into something like "scene_for_Consolebg", and rename "scene_for_OGbg" into "scene" so the game will recognize it instead. 
+![](https://cdn.discordapp.com/attachments/435386185758670850/946710507535077416/cg1.JPG)
+
+If you prefer using the original backgrounds, then rename the folder "scene" of the downloaded CGalt into something like "scene_for_Consolebg", and rename "scene_for_OGbg" into "scene" so the game will recognize it instead. 
 
 **Done!**
