@@ -24,3 +24,7 @@ Or join my patreon.
 ## I have technical issues.
 
 This mod only changes some graphics and as such shouldn’t create issues, so if you have some, check [07th mod’s FAQ or discord server](https://07th-mod.com/home/)
+
+## I have technical issues or a question that is definitely linked to the art mod
+
+For any question, you can [https://discord.gg/Mcy2XVhH](Join the discord server. )
