@@ -12,7 +12,7 @@ It’s NOT compatible with the old/original Japanese release of the game.
 
 No, it only has the content for the 1st one and doesn’t have the necessary art for the future ones, for now at least.
 
-## Will you do the other parts
+## Will you do the other parts?
 
 I will try.
 
