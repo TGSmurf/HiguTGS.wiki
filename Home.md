@@ -45,6 +45,7 @@ Final step, click F10 after launching the game to go to the settings menu of the
 
 ![](https://cdn.discordapp.com/attachments/435386185758670850/946717313300852736/setting1.JPG)
 
+(or NVL mode for the bottom setting depending on your personal preferences)
 
 # Extra Installation for the original backgrounds version
 
