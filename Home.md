@@ -24,7 +24,7 @@ This mod requires 07th Mod to work, so next, you have to install it, fully modde
 
 https://07th-mod.com/home/
 
-Once that’s done, [You can download the mod. ](https://mega.nz/folder/RQpUUDpB#kZLHbfXKA92b9l0JPECrew)
+Once that’s done, [You can download the TGSmurf art Mod. ](https://mega.nz/folder/RQpUUDpB#kZLHbfXKA92b9l0JPECrew)
 
 
 Then, locate your game files (which should have been found to install 07th mod). 
