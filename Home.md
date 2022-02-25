@@ -18,6 +18,15 @@ Compatible with both console backgrounds + 16:9 format and original backgrounds 
 
 [For specific questions or discussions, you can join the discord server](https://discord.gg/Mcy2XVhH)
 
+# Pricing
+
+It’s available entirely for free, be it for the 1st chapter and future ones.
+
+Instead, if you want to support the project and help me do the rest of the series, donations would be very appreciated. 
+
+You can do it directly through **[Paypal](https://www.paypal.com/donate/?hosted_button_id=3DGMV6BBH5J6C)**. 
+
+Or join my **[Patreon](https://www.patreon.com/thegoldensmurf)**.
 
 # Installation
 
@@ -32,7 +41,9 @@ Once that’s done, [You can download the TGSmurf art Mod. ](https://mega.nz/fol
 
 Then, locate your game files (which should have been found to install 07th mod). 
 
-_Higurashi When They Cry\HigurashiEp01_Data\StreamingAssets
+_Higurashi When They Cry\HigurashiEp01_Data\StreamingAssets_
+
+![](https://cdn.discordapp.com/attachments/435386185758670850/946768618752974888/2112210.JPG)
 
 The mod will replace the Steam sprites and add CGs made for it, meaning both the console art and original art will still be fully playable. 
 So if you want to keep the original files of the Steam sprites, do think about making a backup.
