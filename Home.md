@@ -4,6 +4,8 @@
 
 ![](https://cdn.discordapp.com/attachments/435386185758670850/946343573534674944/IMG_5788.jpg)
 
+For any additional question, you can [Join the discord server.](https://discord.gg/Mcy2XVhH)
+
 
 # Showcase
 
