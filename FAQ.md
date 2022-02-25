@@ -1,7 +1,7 @@
 ## I’m new to Higurashi, how do I play it?
 
 
-It’s a visual novel made of 8 parts. You can get the first arc for free on steam. The rest needs to be bought.
+It’s a visual novel split in 8 parts. You can get the first arc for free on steam. The rest needs to be bought.
 
 ## What version do I need?
 
@@ -11,6 +11,10 @@ It’s NOT compatible with the old/original Japanese release of the game.
 ## Can the mod be used for the other parts?
 
 No, it only has the content for the 1st one and doesn’t have the necessary art for the future ones, for now at least.
+
+## Will you do the other parts
+
+I will try.
 
 ## Do I need to pay for it?
 
