@@ -17,7 +17,7 @@ Compatible with both console backgrounds + 16:9 format and original backgrounds 
 
 **Currently, the mod is available for the first arc, Onikakushi.**
 
-[For specific questions or discussions, you can join the discord server](https://discord.gg/Mcy2XVhH)
+[For specific questions or discussions, you can join the discord server](https://discord.gg/gwsvAFumxS)
 
 # Pricing
 
